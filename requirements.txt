@@ -42,7 +42,7 @@ asn1crypto==1.5.1  # cryptography
 cryptography==51.0.1
 
 chardet==7.7.0
-idna==3.21
+idna==3.22
 certifi==2026.11.20  # sentry-sdk
 
 requests==2.34.2
