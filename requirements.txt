@@ -107,7 +107,7 @@ entrypoints==0.4.2
 python-cas==1.7.2
 django-cas-ng==5.1.2
 
-asgiref==3.13.0
+asgiref==3.14.0
 
 backports.zoneinfo;python_version<"3.9"
 webencodings==0.6.1 # django-markdownify
